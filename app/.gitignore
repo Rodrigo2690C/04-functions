@@ -1,0 +1,11 @@
+# Settings locales (pueden tener secretos): NUNCA al repo.
+local.settings.json
+
+.venv/
+__pycache__/
+*.pyc
+
+# Artefactos de Azure Functions Core Tools
+.python_packages/
+bin/
+obj/
